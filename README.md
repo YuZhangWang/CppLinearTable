@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/42LinearTable` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLinearTable`](https://github.com/YuZhangWang/CppLinearTable) |
-| 配套博客 | [Linear Table](https://yuzhang.wang/project-cpp-linear-table/) |
+| 配套博客 | [Linear Table](https://yuzhang.wang/212-cpp-linear-table/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Linear Table](https://yuzhang.wang/project-cpp-linear-table/)
+- 博客文章：[Linear Table](https://yuzhang.wang/212-cpp-linear-table/)
 - GitHub 仓库：[CppLinearTable](https://github.com/YuZhangWang/CppLinearTable)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
